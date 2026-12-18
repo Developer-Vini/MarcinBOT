@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/Developer-Vini/MarcinBOT#readme",
   "dependencies": {
+    "@slack/bolt": "^5.2.1",
     "dotenv": "^18.0.10"
   }
 }
