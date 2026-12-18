@@ -2,7 +2,7 @@
   "name": "slackbot",
   "version": "1.0.0",
   "description": "��#\u0000 \u0000M\u0000a\u0000r\u0000c\u0000i\u0000n\u0000B\u0000O\u0000T\u0000\r\u0000 \u0000",
-  "main": "main.js",
+  "main": "src/app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
