@@ -20,6 +20,11 @@ app.message(/\bgood morning\b/i, async({ message, say }) => {
     await say({ text: `${respond}, <@${message.user}>!`, thread_ts: message.ts});
 });
 
+app.message(/\bhow are you?\b/i, async({ message, say }) => {
+    await say(`I am really well <@${message.user}>`);
+});
+
+
 (async () => {
     await app.start();
     console.log("nada, so sei que ta funcionand");
