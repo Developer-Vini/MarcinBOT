@@ -10,6 +10,14 @@ const app = new App({
 
 
 
+app.event("member_joined_channel", async ({ event, client }) => {
+    try {
+        await client.chat.postMessage({ channel: event.channel, text: `Welcome my channel, <@${event.user}>`})
+    }catch(error){
+        console.error("welcome error", error);
+    }
+})
+
 app.message("hi", async ({ message, say}) => {
     await say(`hello <@${message.user}>`);
 });
