@@ -24,6 +24,10 @@ app.message(/\bhow are you?\b/i, async({ message, say }) => {
     await say(`I am really well <@${message.user}>`);
 });
 
+app.message("what time is it?", async ({ message, say}) => {
+    await say(`see the clock hahah <@${message.user}>`);
+});
+
 
 (async () => {
     await app.start();
