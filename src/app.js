@@ -10,8 +10,14 @@ const app = new App({
 
 
 
-app.message("oi", async ({ message, say}) => {
-    await say(`ola <@${message.user}>`);
+app.message("hi", async ({ message, say}) => {
+    await say(`hello <@${message.user}>`);
+});
+
+app.message(/\bgood morning\b/i, async({ message, say }) => {
+    const hours = new Date().getHours();
+    const respond = hours < 12 ? "Good Morning" : "Good morning... no later no? ahaha"
+    await say({ text: `${respond}, <@${message.user}>!`, thread_ts: message.ts});
 });
 
 (async () => {
